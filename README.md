@@ -1,7 +1,7 @@
 # certifications
 
 ![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
-![Last Commit](https://img.shields.io/github/last-commit/davidribeiro-dev/Certifications)
+![Last Commit](https://img.shields.io/github/last-commit/dribeiro0/Certifications)
 
 Verifiable IT and cybersecurity credentials I've earned, organized by domain. Every entry links to the original issuer's verification page (Credly) and a downloadable PDF copy of the certificate.
 
